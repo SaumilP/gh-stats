@@ -15,26 +15,26 @@
 <text x="18" y="34" fill="#58a6ff" font-size="16" font-weight="800" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Top Languages</text><text x="18" y="54" fill="#9da7b1" font-size="12" font-weight="400" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">@saumilp • primary language • weighted by stars</text>
 <g>
   <rect x="18" y="86" width="444" height="7" rx="6" fill="#161b22" stroke="#30363d" />
-  <rect class="ghstats-bar-fill" x="18" y="86" width="268.25" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
-  <text x="18" y="81" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Python (60.4%)</text>
+  <rect class="ghstats-bar-fill" x="18" y="86" width="271.83673469387753" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
+  <text x="18" y="81" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Python (61.2%)</text>
 </g>
 <g>
   <rect x="18" y="106" width="444" height="7" rx="6" fill="#161b22" stroke="#30363d" />
-  <rect class="ghstats-bar-fill" x="18" y="106" width="74" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
-  <text x="18" y="101" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Java (16.7%)</text>
+  <rect class="ghstats-bar-fill" x="18" y="106" width="72.48979591836734" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
+  <text x="18" y="101" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Java (16.3%)</text>
 </g>
 <g>
   <rect x="18" y="126" width="444" height="7" rx="6" fill="#161b22" stroke="#30363d" />
-  <rect class="ghstats-bar-fill" x="18" y="126" width="64.75" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
-  <text x="18" y="121" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Rust (14.6%)</text>
+  <rect class="ghstats-bar-fill" x="18" y="126" width="63.42857142857142" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
+  <text x="18" y="121" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Rust (14.3%)</text>
 </g>
 <g>
   <rect x="18" y="146" width="444" height="7" rx="6" fill="#161b22" stroke="#30363d" />
-  <rect class="ghstats-bar-fill" x="18" y="146" width="27.75" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
-  <text x="18" y="141" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">TypeScript (6.3%)</text>
+  <rect class="ghstats-bar-fill" x="18" y="146" width="27.183673469387756" height="7" rx="6" fill="#58a6ff" opacity="0.85" />
+  <text x="18" y="141" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">TypeScript (6.1%)</text>
 </g>
 <g>
   <rect x="18" y="166" width="444" height="7" rx="6" fill="#161b22" stroke="#30363d" />
-  <rect class="ghstats-bar-fill" x="18" y="166" width="9.25" height="7" rx="4.625" fill="#58a6ff" opacity="0.85" />
-  <text x="18" y="161" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">HTML (2.1%)</text>
+  <rect class="ghstats-bar-fill" x="18" y="166" width="9.061224489795917" height="7" rx="4.530612244897958" fill="#58a6ff" opacity="0.85" />
+  <text x="18" y="161" fill="#9da7b1" font-size="10" font-weight="600" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">HTML (2.0%)</text>
 </g></svg>
